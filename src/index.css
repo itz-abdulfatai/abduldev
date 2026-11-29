@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+
+@layer base {
+  /* Custom base styles can be added here */
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* @apply border-2 border-red-700 */
+  }
+
+
+
+  button {
+    @apply cursor-pointer
+  }
+}

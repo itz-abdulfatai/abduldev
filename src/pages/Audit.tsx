@@ -31,7 +31,7 @@ export default function AuditPage() {
 
     // Simulate API call / "AI Analysis" time
     setTimeout(() => {
-      navigate("/schedule");
+      navigate("../schedule");
     }, 2500);
   };
 

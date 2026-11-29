@@ -27,9 +27,10 @@ const ServiceEcosystem = () => (
               Paid Acquisition
             </h3>
             <p className="text-gray-400 leading-relaxed">
-              Laser-targeted campaigns on Google & Meta that bring high-intent
-              traffic, not just curiosity clicks. We optimize for wallet-out
-              buyers.
+              We capture visuals highlighting your service and build a strategy
+              to attract high-intent clients. Then we run laser-targeted
+              campaigns on Google, Meta or others to drive traffic that
+              converts.
             </p>
           </div>
           <div className="mt-8 h-32 bg-linear-to-t from-[#2962FF]/20 to-transparent rounded-xl border border-white/5 relative overflow-hidden">
@@ -47,8 +48,10 @@ const ServiceEcosystem = () => (
               <h3 className="text-xl font-bold text-white">CRM & Automation</h3>
             </div>
             <p className="text-gray-400 text-sm">
-              We capture, tag, and nurture every lead automatically. Zero
-              leakage. From "Click" to "Closed" without you lifting a finger.
+              We capture tag and nurture every lead automatically to eliminate
+              leakage and keep contacts moving from click to close. Our CRM
+              syncs channels triggers personalized follow up and uses intent
+              signals so you close more deals with minimal effort.
             </p>
           </BentoCard>
 
@@ -60,7 +63,9 @@ const ServiceEcosystem = () => (
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Strategy</h3>
               <p className="text-gray-500 text-xs">
-                Authority-building assets that warm up cold traffic.
+                We analyze past performance and live data to craft messaging
+                offers and funnels that convert. Strategy connects creative to
+                metrics so campaigns learn faster and improve results over time.
               </p>
             </BentoCard>
 
@@ -71,7 +76,9 @@ const ServiceEcosystem = () => (
               </div>
               <h3 className="text-lg font-bold text-white mb-2">Social</h3>
               <p className="text-gray-500 text-xs">
-                Turning passive followers into active advocates.
+                We turn passive followers into active advocates with purpose
+                driven content and paid amplification that increases engagement
+                and drives qualified leads.
               </p>
             </BentoCard>
           </div>

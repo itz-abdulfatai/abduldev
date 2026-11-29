@@ -52,7 +52,7 @@ const Comparison = () => (
           </h3>
           <ul className="space-y-6">
             {[
-              "Unified Data (Ads feed the CRM automatically)",
+              "Unified Data (Ads feed your CRM automatically)",
               "Financial Metrics (Revenue, ROAS, LTV)",
               "Automated Nurture (Leads close 24/7/365)",
               "Scientific Testing (Data-backed decisions)",
